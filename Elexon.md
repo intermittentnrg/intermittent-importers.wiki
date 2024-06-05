@@ -20,6 +20,8 @@ https://bmrs.elexon.co.uk/api-documentation/endpoint/demand/actual/total
 
 https://bmrs.elexon.co.uk/api-documentation/endpoint/datasets/ATL
 
+Contains duplicate rows per startTime, first row encountered seems to be latest data.
+
 ### Generation per unit
 https://bmrs.elexon.co.uk/api-documentation/endpoint/datasets/B1610
 
