@@ -20,5 +20,9 @@ https://bmrs.elexon.co.uk/api-documentation/endpoint/demand/actual/total
 
 ### Generation per unit
 https://bmrs.elexon.co.uk/api-documentation/endpoint/datasets/B1610
+
 ### Capacity per unit
 https://bmrs.elexon.co.uk/api-documentation/endpoint/datasets/IGCPU
+
+### Temperature
+https://bmrs.elexon.co.uk/api-documentation/endpoint/temperature
