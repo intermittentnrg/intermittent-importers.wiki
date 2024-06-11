@@ -16,7 +16,7 @@
 | Eskom_OCGT_SCO_Pumping |
 | Eskom_Gas_SCO_Pumping |
 | Hydro_Water_SCO_Pumping |
-| Pumped_Water_SCO_Pumping | |
+| Pumped_Water_SCO_Pumping | hydro_pumped_storage |
 | Thermal_Generation |
 | Nuclear_Generation | nuclear |
 | International_Imports | import/export
