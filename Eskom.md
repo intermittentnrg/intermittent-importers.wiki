@@ -19,7 +19,7 @@
 | Pumped_Water_SCO_Pumping | hydro_pumped_storage |
 | Thermal_Generation |
 | Nuclear_Generation | nuclear |
-| International_Imports | import/export
+| International_Imports | import (no export?) |
 | Eskom_OCGT_Generation | fossil_oil |
 | Eskom_Gas_Generation | fossil_gas |
 | Dispatchable_IPP_OCGT | fossil_oil |
